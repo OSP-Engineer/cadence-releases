@@ -1,6 +1,6 @@
 # Verify report - Cadence release channel - 2026-08-10
 
-## Verdict: PASS locally; post-deploy gate pending
+## Verdict: PASS; public unsigned founder prerelease live
 
 Source product commit: `bc79dbcf44ef1d924223312a6914240ce430c663`
 
@@ -25,7 +25,12 @@ SHA-256: `2bb18c803312eda4068e09a8916ea3e56b1613862004cd43629e9b2656ff54fe`
 | Lighthouse | PASS | six P0 pages: 100 performance/accessibility/best-practices/SEO; LCP 0.8-0.9s, CLS 0, TBT 0ms |
 | Console | PASS | zero final page console errors after favicon/CSP fixes |
 | Secrets/private data | PASS | no credential signatures; package omits database, preferences, logs, and PDBs |
-| Public deploy | PENDING | GitHub repository, Pages build, prerelease, and unauthenticated asset check not yet executed |
+| Public deploy | PASS | Public repo commit `85fe468`; Pages run `31356664033` succeeded; HTTPS/HSTS live |
+| Public routes | PASS | 12 required routes/assets returned 200; branded missing route returned 404 |
+| Public artifact | PASS | Unauthenticated HEAD returned 200, 72,579,109 bytes; public checksum and manifest match the local digest |
+| Production mobile | PASS | 390px browser check: no document overflow; exact digest and asset URL rendered |
+| Production Lighthouse | PASS | 100 performance/accessibility/best-practices/SEO; LCP 1.2s, CLS 0, TBT 2ms, zero console errors |
+| Response headers | DISCLOSED | GitHub Pages supplies HSTS/cache; CSP/referrer/frame controls are page markup, not claimed as response headers |
 
 ## Deliberate limitations
 
@@ -37,3 +42,6 @@ SHA-256: `2bb18c803312eda4068e09a8916ea3e56b1613862004cd43629e9b2656ff54fe`
   screenshots and the source a11y tripwire were reviewed; a new clean-profile
   Narrator/NVDA walk remains a promotion gate.
 - The founder beta is x64 and unsigned, with no automatic updater.
+- Payment is closed. The public page presents a proposed USD 49 founding
+  license and founder-request intake only; it does not claim users, payments,
+  or revenue.
