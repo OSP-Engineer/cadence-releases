@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osp-engineer.github.io/cadence-releases/sitemap.xml

@@ -1,0 +1,45 @@
+name: Request a founding beta slot
+description: Express interest in the proposed USD 49 one-user founding offer. This is not a purchase.
+title: "[Founder request] "
+labels: [founder-request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Five founder slots are proposed. A request is not a purchase, and no payment is collected here. Do not include private employer, client, or activity data.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Primary work pattern
+      options:
+        - Solo founder
+        - Developer or technical lead
+        - Consultant or independent professional
+        - Other solo knowledge work
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and architecture
+      placeholder: Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What planning or activity problem should Cadence solve?
+      description: Keep this generic and non-sensitive.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Beta boundaries
+      options:
+        - label: I understand the current build is unsigned Windows x64 beta software.
+          required: true
+        - label: I can provide one feedback call or equivalent written feedback after seven days.
+          required: true
+        - label: I understand written payment, delivery, refund, and support terms come before any payment.
+          required: true

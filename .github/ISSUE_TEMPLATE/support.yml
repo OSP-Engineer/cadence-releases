@@ -1,0 +1,57 @@
+name: Cadence support
+description: Report a reproducible launch, data, or workflow problem without private work data.
+title: "[Support] "
+labels: [support]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post cadence.db, prefs.json, activity screenshots, calendar files, or API keys. The generated health JSON is designed for this public issue.
+  - type: input
+    id: version
+    attributes:
+      label: Cadence version
+      placeholder: 0.2.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2 x64
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Use generic names if a real project or client name is private.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: health
+    attributes:
+      label: Privacy-safe health JSON
+      description: Paste only the file created by Cadence.exe --health.
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed private work data and did not attach Cadence data or preference files.
+          required: true

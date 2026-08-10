@@ -1,0 +1,12 @@
+{
+  "product": "Cadence",
+  "version": "0.2.0-beta.1",
+  "channel": "founder-beta",
+  "platform": "win-x64",
+  "artifact": "Cadence-0.2.0-beta.1-win-x64.zip",
+  "sha256": "2bb18c803312eda4068e09a8916ea3e56b1613862004cd43629e9b2656ff54fe",
+  "sizeBytes": 72579109,
+  "sourceCommit": "bc79dbcf44ef1d924223312a6914240ce430c663",
+  "signed": false,
+  "status": "prerelease"
+}

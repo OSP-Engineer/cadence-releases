@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy and safe support data
+    url: https://osp-engineer.github.io/cadence-releases/support.html
+    about: Read this before posting a diagnostic report.
